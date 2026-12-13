@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "itemsize",
+  "version": "${version}",
+  "name": "ItemSize",
+  "description": "Clientseitige Größenanpassung für gedroppte Items.",
+  "authors": ["Txmmy01"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.txmmy01.itemsize.ItemSizeClient"]
+  },
+  "mixins": ["itemsize.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
