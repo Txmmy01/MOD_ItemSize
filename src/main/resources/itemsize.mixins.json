@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "de.txmmy01.itemsize.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ItemEntityRendererMixin", "ItemEntityRenderStateMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
